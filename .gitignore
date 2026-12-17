@@ -1,0 +1,21 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 忽略 log、data、model 目录中的内容，但保留目录本身
+log/*
+!log/.gitkeep
+
+data/*
+!data/.gitkeep
+!data/fig/
+data/fig/*
+!data/fig/.gitkeep
+
+model/*
+!model/.gitkeep
